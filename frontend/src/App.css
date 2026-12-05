@@ -2,10 +2,44 @@ a {
   text-decoration: none;
 }
 
+body {
+  background-color: #d0bef1;
+  color: #232323;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  margin-top: 16px;
+}
+
+ul {
+  display: flex;
+  list-style-type: none;
+  align-items: center;
+  padding: 0;
+  gap: 16px
+}
+
+ul * {
+  color: #232323;
+  font-size: 16px;
+  font-weight: 900;
+  text-shadow: 0 1px 3px  #8f128b55;
+}
+
 .home {
   display: flex;
   flex: 1;
-  flex-direction: row;
   align-items: center;
   gap: 16px;
+}
+
+.nav {
+  background-color: #ece9f4;
+  width: 97vw;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  box-shadow: 0 0px 10px 5px #4909472a;
+  border-radius: 16px;
+}
+
+.navLinks {
+  display: flex;
 }
