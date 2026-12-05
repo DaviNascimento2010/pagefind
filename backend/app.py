@@ -7,9 +7,10 @@ CORS(app=app, header='Access-Control-Allow-Origin', origin='http://127.0.0.1:517
 @app.route('/', methods=['GET', 'POST'])
 def index():
   if request.method == 'POST':
-    name = request.get_json()
+    print(request.content_type)
+    query = request.get_json()
     
-    return 
+    return 'nice'
   return 'hi'
 
 if __name__ == '__main__':

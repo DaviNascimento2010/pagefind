@@ -1,7 +1,14 @@
 import { IoSearch } from "react-icons/io5";
 import '../static/Home.css'
+import type React from "react";
 
-export default function SearchBar() {
+interface SearchbarProps {
+  value: string
+  onChange: (e: React.ChangeEvent<HTMLInputElement>) => void
+  onClick: React.MouseEventHandler<HTMLButtonElement>
+}
+
+export default function SearchBar({ value, onChange, onClick }: SearchbarProps) {
   return (
     <div style={{
       minHeight: '35px',
@@ -21,14 +28,16 @@ export default function SearchBar() {
       <IoSearch size={25} color='#560a54'/>
       <input style={{
         flex: 1,
-        backgroundColor: 'inherit'
+        backgroundColor: 'inherit',
         }}
         type="text" 
-        id="search" 
+        id="search"
+        value={value}
         placeholder="Pesquise um livro..."
+        onChange={onChange}
         />
 
-      <button className="submitBtn">Pesquisar</button>
+      <button className="submitBtn" onClick={onClick}>Pesquisar</button>
     </div>
   )
 }
