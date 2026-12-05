@@ -1,0 +1,42 @@
+.homeMain {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto 1fr;
+  justify-content: center;
+  height: 100vh;
+}
+
+.homeTitle {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px;
+}
+
+.popular {
+  grid-row: 2;
+  background-color: #ece9f4;
+  border-top-right-radius: 200px;
+  border-top-left-radius: 200px;
+  overflow-y: auto;
+}
+
+.submitBtn {
+  border: none;
+  background-color: #7616e4;
+  color: #ece9f4;
+  height: 100%;
+  border-radius: 30px;
+  padding: 12px;
+  box-shadow: 0 0px 5px 2px #bd0db738;
+}
+
+.submitBtn:hover {
+  background-color: #4f1098;
+}
+
+h1 {
+  text-shadow: 0 2px 3px  #8f128b55;
+}
