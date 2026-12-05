@@ -69,3 +69,9 @@ ul * {
 .navLinks {
   display: flex;
 }
+
+.navLinks a:hover {
+  color: #4f1098;
+  border-bottom: 4px solid #4f1098;
+  padding-bottom: 21px;
+}
