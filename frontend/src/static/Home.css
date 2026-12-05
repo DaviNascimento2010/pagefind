@@ -16,6 +16,7 @@
 }
 
 .popular {
+  padding: 5%;
   grid-row: 2;
   background-color: #ece9f4;
   border-top-right-radius: 200px;

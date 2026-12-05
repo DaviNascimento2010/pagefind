@@ -5,19 +5,32 @@ import { fetchApi } from '../api'
 
 export default function Home() {
   const [text, setText] = useState('')
+  const [books, setBooks] = useState<Book[]>([])
+
+  interface Book {
+    id: string
+    title: string
+    publish: string
+    image: string | null
+    authors: string[]
+  }
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setText(e.target.value)
   }
 
+
+
   const handleClick = async () => {
     try {
-      await fetchApi('/', {
+      const response = await fetchApi('/', {
         method: 'POST',
+        headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({query: text})
       })
-    } catch {
-
+      setBooks(response)
+    } catch (err) {
+      throw(err)
     }
   }
 
@@ -29,7 +42,11 @@ export default function Home() {
           <SearchBar value={text} onChange={handleChange} onClick={handleClick}/>
         </div>
       <div className="popular">
-          {text}
+          {books.map((book) => {
+            return(
+              <p key={book.id}>{book.title}</p>
+            )
+            })}
       </div>
     </main>
   )
