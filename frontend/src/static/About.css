@@ -1,0 +1,13 @@
+.aboutContent {
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    background-color: #ece9f4;
+    margin: 30px;
+    padding: 16px;
+    border-radius: 18px;
+}
+
+.aboutContent::-webkit-scrollbar {
+    display: none;
+}

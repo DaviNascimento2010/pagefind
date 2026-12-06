@@ -15,10 +15,10 @@ export function Navbar() {
               <a href="/">Home</a>
             </li>
             <li>
-              <a href="/">Sobre</a>
+              <a href="/about">Sobre</a>
             </li>
             <li>
-              <a href="/">Favoritos</a>
+              <a href="#">Favoritos</a>
             </li>
           </ul>
         </div>
