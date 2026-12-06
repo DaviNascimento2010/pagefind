@@ -12,11 +12,16 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 24px;
+  padding: 20px;
+  padding-top: 0px;
 }
 
 .popular {
-  padding: 5%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  padding: 10%;
+  padding-top: 35px;
+  gap: 20px;
   grid-row: 2;
   background-color: #ece9f4;
   border-top-right-radius: 200px;

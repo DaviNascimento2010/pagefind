@@ -2,18 +2,11 @@ import { useState } from 'react'
 import SearchBar from '../components/SearchBar'
 import '../static/Home.css'
 import { fetchApi } from '../api'
+import { Card, type Book } from '../components/Card'
 
 export default function Home() {
   const [text, setText] = useState('')
   const [books, setBooks] = useState<Book[]>([])
-
-  interface Book {
-    id: string
-    title: string
-    publish: string
-    image: string | null
-    authors: string[]
-  }
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setText(e.target.value)
@@ -44,7 +37,7 @@ export default function Home() {
       <div className="popular">
           {books.map((book) => {
             return(
-              <p key={book.id}>{book.title}</p>
+              <Card key={book.id} image={book.image} title={book.title} />
             )
             })}
       </div>

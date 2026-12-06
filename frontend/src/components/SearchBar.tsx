@@ -23,7 +23,7 @@ export default function SearchBar({ value, onChange, onClick }: SearchbarProps) 
       gap: 8,
       boxShadow: '0 0px 5px 5px #bd0db715',
       position: 'absolute',
-      top: '90%',
+      top: '80%',
     }}>
       <IoSearch size={25} color='#560a54'/>
       <input style={{
